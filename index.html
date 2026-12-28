@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petal of Butterfly | Web Design Practical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="butterfly-field" aria-hidden="true">
+    <span>🦋</span><span>🦋</span><span>🦋</span><span>🦋</span><span>🦋</span>
+    <span>🦋</span><span>🦋</span><span>🦋</span><span>🦋</span><span>🦋</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✿</span> petal <i>&</i> sky</a>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="my_first_page.html">First Page</a>
+      <a href="profile.html">Profile</a>
+      <a href="responsive_cards.html">Gallery</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Switch colour mode" title="Switch colour mode">☾</button>
+      <button class="menu-button" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="sparkle">✧</span> HTML, CSS & BOOTSTRAP PRACTICAL</span>
+        <h1>A little corner<br>of <span>creativity.</span></h1>
+        <p class="hero-description">Welcome to my web design practical project — a soft blend of pastel colours, tiny details and the things I love creating.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="my_first_page.html">Explore the website <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">♡</span><span>Made with a little bit of pink, blue & imagination.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card">
+          <div class="art-topline"><span>✦ A SOFT DAY</span><span>NO. 001</span></div>
+          <div class="sun-disc"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="art-butterfly">🦋</div>
+          <div class="art-caption"><strong>Dream in pastels</strong><small>little things make life lovely</small></div>
+        </div>
+        <span class="floating flower flower-a">✿</span><span class="floating flower flower-b">✧</span>
+        <span class="floating mini-butterfly">🦋</span>
+      </div>
+    </section>
+
+    <section class="music-strip section-shell">
+      <div class="music-info"><div class="music-icon">♫</div><div><strong>Little soundtrack</strong><small>Play a song while you explore</small></div></div>
+      <audio id="backgroundMusic" loop preload="metadata"><source src="tamat.mp3" type="audio/mpeg"></audio>
+      <button id="musicToggle" class="play-button" type="button" aria-label="Play music">▶</button>
+      <div class="track-name"><strong>Tamat - blacken, Jinkoo & ShamKwek</strong><small id="musicStatus">Press play to begin</small></div>
+      <div class="timeline-box">
+        <div class="time-labels">
+          <span id="currentTime">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+        <input type="range" id="timeline" min="0" max="0" value="0" step="0.1" aria-label="Seek through song">
+      </div>
+      <label class="volume-control" for="volumeSlider"><span>VOL</span><input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.35"><span id="volumeValue">35%</span></label>
+    </section>
+
+    <section class="work-section section-shell" id="work">
+      <div class="section-heading"><div><span class="eyebrow">TAKE A LOOK AROUND</span><h2>What's inside?</h2></div><p>Three small tasks, each with its own little personality.</p></div>
+      <div class="task-grid">
+        <a class="task-card task-pink" href="my_first_page.html"><div class="task-number">01 / HTML BASICS</div><div class="task-illustration">🌷</div><h3>First Page</h3><p>A little introduction with a heading, paragraph, hobby list, image and a useful link.</p><span class="card-link">Explore task <b>↗</b></span></a>
+        <a class="task-card task-blue" href="profile.html"><div class="task-number">02 / PROFILE</div><div class="task-illustration">🫧</div><h3>Profile</h3><p>A personal profile with an introduction, skills list and proficiency table.</p><span class="card-link">Explore task <b>↗</b></span></a>
+        <a class="task-card task-lilac" href="responsive_cards.html"><div class="task-number">03 / BOOTSTRAP</div><div class="task-illustration">🦋</div><h3>Gallery</h3><p>A colourful collection of responsive Bootstrap cards.</p><span class="card-link">Explore task <b>↗</b></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>✿ petal & sky</span><span>Designed with care · HTML, CSS & Bootstrap</span><a href="#top">Back to top ↑</a></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
